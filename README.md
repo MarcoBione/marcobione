@@ -4,8 +4,6 @@
 
 <h3 align="left">I'm Marco and i like Electronics & Informatics</h3>
 
-- 🌱 I’m currently master **Vue3** with a project and learning **TS** + **Tailwind CSS**
-
 - 📫 How to reach me **marcobione.work@gmail.com** for job opportunities🙏
 
 - 📄 Know about my experiences on LinkedIn: [https://www.linkedin.com/in/marco-bione-91b0151b6/](https://www.linkedin.com/in/marco-bione-91b0151b6/)
